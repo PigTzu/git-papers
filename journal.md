@@ -1,4 +1,4 @@
-sandy, ASC
+Add author and title
 Add intro
 Use reference in introduction
 Add second reference to introduction
